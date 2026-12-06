@@ -23,7 +23,7 @@ export type Project = {
   codeUrl?: string;
 };
 
-export type Certification = { name: string; issuer: string; year: string };
+export type Certification = { name: string; short: string; issuer: string; year: string };
 
 export type Education = {
   degree: string;
@@ -230,12 +230,12 @@ export const profile = {
   ] satisfies Project[],
 
   certifications: [
-    { name: "Databricks Certified Data Engineer Associate", issuer: "Databricks", year: "2026" },
-    { name: "AWS Certified Cloud Practitioner", issuer: "AWS", year: "2026" },
-    { name: "IBM Generative & Agentic AI Data Engineer", issuer: "IBM", year: "2026" },
-    { name: "Claude Certified Developer – Foundations", issuer: "Anthropic", year: "2026" },
-    { name: "Codex Solutions Practitioner", issuer: "OpenAI", year: "2026" },
-    { name: "Designing and Implementing a Data Science Solution on Azure", issuer: "Microsoft", year: "2025" },
+    { name: "Databricks Certified Data Engineer Associate", short: "Databricks Data Engineer Associate", issuer: "Databricks", year: "2026" },
+    { name: "AWS Certified Cloud Practitioner", short: "AWS Cloud Practitioner", issuer: "AWS", year: "2026" },
+    { name: "IBM Generative & Agentic AI Data Engineer", short: "IBM Generative & Agentic AI", issuer: "IBM", year: "2026" },
+    { name: "Claude Certified Developer – Foundations", short: "Claude Certified Developer", issuer: "Anthropic", year: "2026" },
+    { name: "Codex Solutions Practitioner", short: "OpenAI Codex Practitioner", issuer: "OpenAI", year: "2026" },
+    { name: "Designing and Implementing a Data Science Solution on Azure", short: "Azure Data Science Solution", issuer: "Microsoft", year: "2025" },
   ] satisfies Certification[],
 
   education: [
@@ -256,8 +256,8 @@ export const profile = {
 export const navItems: Link[] = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
-  { label: "Certs", href: "#certifications" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Certs", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
