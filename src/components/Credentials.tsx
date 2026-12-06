@@ -9,7 +9,7 @@ const iconWrap =
 
 export function Certifications() {
   return (
-    <Section id="certifications" index={5} title="Certifications" subtitle="Credentials and certificates">
+    <Section id="certifications" index={3} title="Certifications" subtitle="Credentials and certificates">
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {profile.certifications.map((c) => (
           <li key={c.name} className={`${card} p-5`}>

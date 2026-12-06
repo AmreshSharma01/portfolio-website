@@ -11,10 +11,9 @@ export function Projects() {
   return (
     <Section
       id="projects"
-      index={4}
+      index={5}
       title="Projects"
       subtitle="Data, analytics and geospatial work"
-      className="bg-slate-50 dark:bg-slate-900/40"
     >
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {profile.projects.map((p) => {

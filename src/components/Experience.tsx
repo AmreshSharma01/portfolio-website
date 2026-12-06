@@ -4,7 +4,13 @@ import { Section } from "./Section";
 
 export function Experience() {
   return (
-    <Section id="experience" index={3} title="Experience" subtitle="Where I have worked">
+    <Section
+      id="experience"
+      index={4}
+      title="Experience"
+      subtitle="Where I have worked"
+      className="bg-slate-50 dark:bg-slate-900/40"
+    >
       <ol className="relative mx-auto max-w-4xl">
         {profile.experience.map((role, i) => {
           const current = role.end === "Present";

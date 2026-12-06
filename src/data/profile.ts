@@ -257,8 +257,8 @@ export const profile = {
 export const navItems: Link[] = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
+  { label: "Certs", href: "#certifications" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
-  { label: "Certs", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
