@@ -54,7 +54,6 @@ export const profile = {
   email: "amreshkrishna050@gmail.com",
   location: "Calgary, AB",
   siteUrl: "https://www.amreshsharma.com.np",
-  formspreeEndpoint: "https://formspree.io/f/moqgepzn",
   links: {
     linkedin: "https://www.linkedin.com/in/amresh-sharma-8708b0192/",
     github: "https://github.com/AmreshSharma01",
