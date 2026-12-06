@@ -134,7 +134,7 @@ export const profile = {
       company: "Wipro",
       location: "Calgary, AB (Hybrid)",
       start: "Dec 2023",
-      end: "Mar 2026",
+      end: "Mar 2025",
       bullets: [
         "ETL/ELT pipelines with AWS Glue, PySpark, Python and SQL.",
         "Data lakes on S3, Glue Data Catalog and Athena.",
@@ -142,10 +142,10 @@ export const profile = {
       ],
     },
     {
-      title: "Software Engineer",
+      title: "Software Engineer | Data Engineer",
       company: "Aerialarts",
       location: "United States (Remote)",
-      start: "Jul 2022",
+      start: "Jul 2021",
       end: "Aug 2023",
       bullets: [
         "ETL into PostgreSQL that improved data quality and accuracy by 25%.",
